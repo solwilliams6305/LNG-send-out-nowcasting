@@ -296,3 +296,4 @@ snapshot_utc,entsog_rows,entsog_hourly_rows,alsi_rows,alsi_key_present,errors
 2026-12-09T06:45:58+00:00,1162,117,0,1183,132,260,True,True,alsi: ALSI error: API key: 39de0b26a79f0cf003c4f3c2149d6277
 2026-12-10T01:22:33+00:00,1164,96,660,1179,1248,288,True,True,
 2026-12-10T07:55:34+00:00,1165,121,660,1179,192,288,True,True,
+2026-12-10T10:24:30+00:00,1168,125,660,1187,348,262,True,True,
