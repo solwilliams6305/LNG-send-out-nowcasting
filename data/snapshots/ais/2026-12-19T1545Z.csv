@@ -1,0 +1,2 @@
+snapshot_utc,mmsi,name,imo,ship_type,loa,beam,draught_m,lat,lon,sog,nav_status,terminal,berth_sub,at_berth,likely_lng_carrier,destination,n_pos,first_seen,last_seen
+2026-12-19T15:48:11+00:00,538008262,HOURAI MARU,9796585,80,183,30,7.1,70.68423333333334,23.599300000000003,0,5,depart_hammerfest,,False,True,NOHFT,2,2026-12-19 15:51:02.25936238 +0000 UTC,2026-12-19 15:54:00.466769008 +0000 UTC
