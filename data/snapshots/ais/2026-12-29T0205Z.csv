@@ -1,0 +1,2 @@
+snapshot_utc,mmsi,name,imo,ship_type,loa,beam,draught_m,lat,lon,sog,nav_status,terminal,berth_sub,at_berth,likely_lng_carrier,destination,n_pos,first_seen,last_seen
+2026-12-29T02:07:38+00:00,563315600,BW BOREALIS,9968944,80,295,46,9.5,70.68453500000001,23.60044,0,5,depart_hammerfest,,False,True,LT KLJ > NO HFT,1,2026-12-29 02:10:14.633141605 +0000 UTC,2026-12-29 02:11:44.317002932 +0000 UTC
